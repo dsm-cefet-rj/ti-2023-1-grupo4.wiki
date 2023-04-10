@@ -9,4 +9,4 @@
 | Teams Pro  | R$ 136 / mês |
 | Hospedagem Site  |  R$ 50 / mês |
 
-#### Valor Total Mensal: R$ 25.191 / mês 
+**Valor Total Mensal: R$ 25.191 / mês** 
