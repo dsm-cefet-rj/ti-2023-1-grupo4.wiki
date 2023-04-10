@@ -3,5 +3,5 @@ Software com a finalidade de facilitar o processo de pedidos e pagamento de refe
 Para mais informações sobre o projeto, acesse as seguintes páginas:
 
 * [Planejamento de Custos](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/Planejamento-de-Custos)
-* [Plano de Qualidade](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/Plano-de-Qualidade)
+* [Planejamento de Qualidade](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/Planejamento-de-Qualidade)
 * [Fluxograma de Tratamento de Bugs](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/Fluxograma-de-Tratamento-de-Bugs)
