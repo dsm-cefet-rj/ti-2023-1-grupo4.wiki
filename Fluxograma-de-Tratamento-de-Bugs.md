@@ -1,1 +1,1 @@
-Imagem
+![](https://cefetrjbr-my.sharepoint.com/:i:/g/personal/15484039703_cefet-rj_br/EcnyAYZy1aRCjcrMZR-vXvwBhjFLtKUyNDiAw9u0OBQikQ?e=HI94YW)
