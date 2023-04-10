@@ -1,0 +1,1 @@
+Software com a finalidade de facilitar o processo de pedidos e pagamento de refeições rápidas do restaurante.
