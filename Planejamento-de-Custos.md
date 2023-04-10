@@ -1,5 +1,3 @@
-## Planejamento de Custos
-
 | Descrição | Valor |
 | :------------------------- | :--------------- |
 | Salário da Equipe de Gestão  | R$ 12.000 / mês |
