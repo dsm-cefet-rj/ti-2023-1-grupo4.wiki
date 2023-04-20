@@ -1,12 +1,11 @@
 ## Comunicação
 | Tipo de Comunicação                  | Destinatário    | Método         | Frequência | Formato      | Remetente           |
 |--------------------------------------|-----------------|----------------|------------|--------------|---------------------|
-| Reunião de Sprint                    | Equipe Integrada| Teams          | Semanal    | Ligação      | Equipe de Gerência  |
-| Alinhamento - Reunião                | Equipe Integrada| Teams          | Sob Demanda| Ligação      | Equipe de Gerência  |
-| Dúvida, erros e feedbacks            | Equipe Integrada| Teams/Whatsapp | Sob Demanda| Ligação/Chat | Equipe Integrada    |
+| Alinhamento - Reunião                | Equipe Integrada| Teams          | Semanal ou Quinzenal, dependendo da demanda | Ligação      | Equipe de Gerência  |
+| Dúvida, erros e feedbacks            | Equipe Integrada| Teams/Whatsapp | Sob Demanda, com resposta em até 2 dias| Ligação/Chat | Equipe Integrada    |
 | Apresentação da equipe gerência      | Professor       | Sala de aula   | Semanal    | Presencial   | Equipe de Gerência  |
 | Apresentação da equipe de PSW        | Professor       | Sala de aula   | Semanal    | Presencial   | Equipe de PSW       |
-| Entrega de documentação e resultados | Professor       | Github Wiki    | Sob Demanda| Post         | Equipe de gerência  |
+| Entrega de documentação e resultados | Professor       | Github Wiki    | Trimestral | Post         | Equipe de gerência  |
 
 
 ## Definição de Impactos e Riscos
