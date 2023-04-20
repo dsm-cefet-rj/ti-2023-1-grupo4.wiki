@@ -24,4 +24,3 @@ Além disso, espera-se que todas as funcionalidades e telas do sistema estejam a
 
 - Design responsivo, capaz de se adaptar a variadas telas;
 - Velocidade de carregamento aceitável;
-- Medidas de segurança, como encriptação de dados e protocolo HTTPS implementados.
