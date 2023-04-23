@@ -1,8 +1,7 @@
 | Descrição | Valor |
 | :------------------------- | :--------------- |
-| Salário da Equipe de Gestão  | R$ 12.000 / mês |
-| Salário da Equipe de Programação | R$ 12.000 / mês |
-| MongoDB + Server  | R$ 285 / mês |
+| Salário da Equipe de Gestão  | R$ 784,00      |
+| Salário da Equipe de Programação | R$ 5211,00 |
 | Ajuda de Custo Home Office  | R$ 720 / mês |
 | Teams Pro  | R$ 136 / mês |
 | Hospedagem Site  |  R$ 50 / mês |
