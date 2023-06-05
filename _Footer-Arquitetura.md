@@ -1,0 +1,1 @@
+Parte direcionada à trabalho de Arquitetura e Padrões de Software.
