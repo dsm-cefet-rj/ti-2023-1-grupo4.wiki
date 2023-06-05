@@ -20,7 +20,9 @@ Além disso, é possível observar uma sub-arquitetura seguindo o padrão MVC (M
 * Controle (Controller): Responsável pela intermediação entre a visão e o modelo, gerenciando as interações do usuário e coordenando as ações correspondentes no sistema.
 
 Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidades, facilitando a manutenção e a evolução do projeto ao longo do tempo.
+# Diagrama de Componentes
 
+# Diagrama de Comunicação
 
 
 
