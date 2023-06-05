@@ -1,1 +1,1 @@
-Serão aqui postados tudo relacionada à arquitetura e padrões.
+Arquitetura e Padrões de Software.
