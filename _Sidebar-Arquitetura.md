@@ -1,3 +1,1 @@
-
-
-Arquitetura
+Serão aqui postados tudo relacionada à arquitetura e padrões.
