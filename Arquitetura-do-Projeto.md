@@ -20,10 +20,23 @@ Além disso, é possível observar uma sub-arquitetura seguindo o padrão MVC (M
 * Controle (Controller): Responsável pela intermediação entre a visão e o modelo, gerenciando as interações do usuário e coordenando as ações correspondentes no sistema.
 
 Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidades, facilitando a manutenção e a evolução do projeto ao longo do tempo.
-# Diagrama de Componentes
+## Diagrama de Componentes
 
-# Diagrama de Comunicação
+![projetoPACKAGE](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/64960dc4-a068-4173-93cc-02b79d77e65b)
 
+| Módulo | Ação |
+| ------------- | ------------- |
+| Models | |
+| Controllers |
+| utils |   |
+| Middleware| |
+| Configs| |
+| Routes| |
+| Services| |
+| Pages | |
+| Componentes| |
+| Render | |
+| Database | |
 
 
 
