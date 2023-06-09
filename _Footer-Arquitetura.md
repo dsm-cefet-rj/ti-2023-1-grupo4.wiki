@@ -1,1 +1,1 @@
-Parte direcionada à trabalho de Arquitetura e Padrões de Software.
+Trabalho Coletivo feito por PSW, APS e GPTI.
