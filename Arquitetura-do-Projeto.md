@@ -40,7 +40,7 @@ Link de Acesso à Imagem acima:[Diagrama de Componentes](https://drive.google.co
 | Render | |
 | Database | |
 
-
+## Padrões de Software Utilizados
 
 # Arquitetura To - Be
 
@@ -55,3 +55,7 @@ Foram sugeridas as seguintes modificações a fim de atender uma arquitetura ide
 | ------------- | ------------- |
 | Remoção do Cabeçalho Admin de _frontend/src/componentes_| Criação de Apenas um cabeçalho que engloba tudo. Essa modificação serve para diminuir a quantidade de arquivos e trazer um padrão simples ao projeto.|
 | Criação de um service para cada controller em _backend/src/services_ | Serve para criar uma camada de abstração suficiente evitando a manipulação direta do banco de dados e o service poderá cuidar de validações evitando conflitos e centralizando acesso aos dados.|
+
+
+## Padrões de Software Sugeridos:
+
