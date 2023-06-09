@@ -77,4 +77,4 @@ Obs.: No momento, um service já está sendo utilizado na aplicação para as fu
 
 - **DAO:** Apesar de estar sendo usado no backend, também seria possível usufruir desse padrão no frontend, trazendo mais facilidade ao acesso de dados a cada objeto. Não existe, no momento, uma representação das estruturas `Delivery`, `Item`, `Order` e `User` no front-end — logo, caso alguma alteração seja feita no backend e novos campos sejam incluídos ou modificados, será dificíl atualizar o front-end para refletir essas mudanças.
 
-## Sugestões de uso de táticas para melhorar a performance e segurança da aplicação.
+# Sugestões de uso de táticas para melhorar a performance e segurança da aplicação.
