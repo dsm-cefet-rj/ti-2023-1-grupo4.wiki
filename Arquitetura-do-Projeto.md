@@ -41,3 +41,10 @@ Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidade
 
 
 # Arquitetura To - Be
+
+##Diagrama de Componentes Modificado
+![MelhoriasPKG](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/93d97d50-9e86-4055-883e-729c81ad7a06)
+
+
+| Modificação | Justificativa |
+| ------------- | ------------- |
