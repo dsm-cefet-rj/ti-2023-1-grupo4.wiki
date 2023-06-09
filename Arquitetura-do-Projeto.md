@@ -49,6 +49,8 @@ Link de Acesso à Imagem acima:[Diagrama de Componentes](https://drive.google.co
 Link de Acesso à imagem acima: [Modificação do Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/93d97d50-9e86-4055-883e-729c81ad7a06)
 
 
+Foram sugeridas as seguintes modificações a fim de atender uma arquitetura ideal para o projeto.
+
 | Modificação | Justificativa |
 | ------------- | ------------- |
 | Remoção do Cabeçalho Admin de _frontend/src/componentes_| Criação de Apenas um cabeçalho que engloba tudo. Essa modificação serve para diminuir a quantidade de arquivos e trazer um padrão simples ao projeto.|
