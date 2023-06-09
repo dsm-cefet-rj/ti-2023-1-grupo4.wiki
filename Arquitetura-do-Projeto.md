@@ -42,9 +42,11 @@ Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidade
 
 # Arquitetura To - Be
 
-##Diagrama de Componentes Modificado
+## Diagrama de Componentes Modificado
 ![MelhoriasPKG](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/93d97d50-9e86-4055-883e-729c81ad7a06)
 
 
 | Modificação | Justificativa |
 | ------------- | ------------- |
+| Remoção do Cabeçalho Admin de _frontend/src/componentes_| Criação de Apenas um cabeçalho que engloba tudo. Essa modificação serve para diminuir a quantidade de arquivos e trazer um padrão simples ao projeto.|
+| Criação de um service para cada controller em _backend/src/services_ | Serve para criar uma camada de abstração suficiente evitando a manipulação direta do banco de dados e o service poderá cuidar de validações evitando conflitos e centralizando acesso aos dados.|
