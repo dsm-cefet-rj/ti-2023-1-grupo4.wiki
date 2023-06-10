@@ -24,7 +24,7 @@ Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidade
 
 ![projetoPACKAGE](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/64960dc4-a068-4173-93cc-02b79d77e65b)
 
-Link de Acesso à Imagem acima:[Diagrama de Componentes](https://drive.google.com/file/d/1Q3RIhT6vbqdDeZD7jknnIff1nNg0QDzy/view?usp=drive_link)
+Link de Acesso à Imagem acima:[Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/64960dc4-a068-4173-93cc-02b79d77e65b)
 
 | Módulo | Ação |
 | ------------- | ------------- |
