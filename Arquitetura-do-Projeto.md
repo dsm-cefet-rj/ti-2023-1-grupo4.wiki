@@ -11,7 +11,7 @@ O projeto adota uma arquitetura de camadas, seguindo um padrão comum na indúst
 
 * Banco de Dados: Responsável pelo armazenamento e recuperação de informações utilizadas pelo sistema. É utilizado para persistir dados de forma estruturada, garantindo a integridade e a disponibilidade dos mesmos.
 
-Além disso, é possível observar uma sub-arquitetura seguindo o padrão MVC (Model-View-Controller) na camada de front-end. Essa abordagem divide o sistema em três componentes:
+Além disso, é possível observar uma sub-arquitetura seguindo o padrão MVC (Model-View-Controller) na camada de front-end e back-end. Essa abordagem divide o sistema em três componentes:
 
 * Modelo (Model): Responsável pela representação e manipulação dos dados, bem como pela lógica de negócios relacionada a eles.
 
@@ -19,7 +19,7 @@ Além disso, é possível observar uma sub-arquitetura seguindo o padrão MVC (M
 
 * Controle (Controller): Responsável pela intermediação entre a visão e o modelo, gerenciando as interações do usuário e coordenando as ações correspondentes no sistema.
 
-Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidades, facilitando a manutenção e a evolução do projeto ao longo do tempo.
+Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidades, facilitando a manutenção e a evolução do projeto ao longo do tempo. Foi feito um Diagrama de Componentes a fim de observar claramente a estrutura MVC.
 ## Diagrama de Componentes
 
 ![projetoPACKAGE](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/64960dc4-a068-4173-93cc-02b79d77e65b)
