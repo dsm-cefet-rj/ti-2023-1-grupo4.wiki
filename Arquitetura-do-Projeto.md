@@ -82,6 +82,6 @@ Obs.: No momento, um service já está sendo utilizado na aplicação para as fu
 Para o projeto criado, as seguintes estratégias serão aplicadas de acordo com objetivo.
 
 ## Performance
-Armazenamento em cache: É aconselhável, para o projeto, utilizar o armazenamento em cache, principalmente nos dados que são acessados frequentemente, como o Cardápio e o Carrinho. Isso reduz a carga no banco de dados e aumenta a velocidade de resposta de aplicação.
+- **Armazenamento em cache**: É aconselhável, para o projeto, utilizar o armazenamento em cache, principalmente nos dados que são acessados frequentemente, como o Cardápio e o Carrinho. Isso reduz a carga no banco de dados e aumenta a velocidade de resposta de aplicação.
 
 ## Segurança de Aplicação
