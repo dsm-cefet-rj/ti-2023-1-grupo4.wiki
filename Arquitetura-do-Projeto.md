@@ -82,9 +82,14 @@ Obs.: No momento, um service já está sendo utilizado na aplicação para as fu
 Para o projeto criado, as seguintes estratégias serão aplicadas de acordo com objetivo.
 
 ## Performance
-- **Armazenamento em cache**: É aconselhável, para o projeto, utilizar o armazenamento em cache, principalmente nos dados que são acessados frequentemente, como o Cardápio e o Carrinho. Isso reduz a carga no banco de dados e aumenta a velocidade de resposta de aplicação.
-- **Design responsivo**: Indica-se, para o Aplicativo, o uso de um design responsivo e adaptável à diversos dispositivos, como computador, celular e Tablets. Isso fará com que a experiência do cliente seja constante no dispositivo desejado pelo cliente. Além disso, o design responsivo auxilia no gerenciamento da aplicação pelos autores e também pelos usuários.
-- **Escalabilidade**: Para o projeto, o uso da Escalabilidade trará melhorias significativas em questão de desempenho. Para isso, a utilização de serviços em nuvem escaláveis e recursos de balanceamento de cargo são indicados à serem utilizados futuramente.
+- **Sugestão**: Utilizar-se do Armazenamento em cache 
+> **Justificativa**É aconselhável, para o projeto, utilizar o armazenamento em cache, principalmente nos dados que são acessados frequentemente, como o Cardápio e o Carrinho. Isso reduz a carga no banco de dados e aumenta a velocidade de resposta de aplicação.
+- **Sugestão**: Uso melhor do Design Responsivo: 
+> **Justificativa**: Indica-se, para o Aplicativo, o uso de um design responsivo e adaptável à diversos dispositivos, como computador, celular e Tablets. Isso fará com que a experiência do cliente seja constante no dispositivo desejado pelo cliente. Além disso, o design responsivo auxilia no gerenciamento da aplicação pelos autores e também pelos usuários.
+- **Sugestão**: Escalabilidade
+>**Justificativa** Para o projeto, o uso da Escalabilidade trará melhorias significativas em questão de desempenho. Para isso, a utilização de serviços em nuvem escaláveis e recursos de balanceamento de cargo são indicados à serem utilizados futuramente.
+**Sugestão**: Adicionar paginação no projeto em pontos críticos
+>**Justificativa**: Alguns pontos do projeto, conforme o projeto escala, podem retornar uma quantidade muito grande de dados para o frontend, caso não seja adicionado a paginação. Isso pode gerar grandes problemas de performace. Um exemplo de onde poderia ser adicionado a paginação, são nos endpoints de consulta relacionados a pedido. 
 
 ## Segurança de Aplicação
 **Sugestão**: Implementar sistema de refresh token
@@ -101,9 +106,6 @@ Para o projeto criado, as seguintes estratégias serão aplicadas de acordo com 
 
 **Sugestão**: Adicionar mais tratativas de erro no backend
 >**Justificativa**: Muitas endpoint possuem apenas um try catch e retornam um erro, geralmente com status 500, se qualquer erro ocorrer. Deveria ser adicionado mais tratativas, por exemplo, antes de tentar realizar a criação de um registro, verificar se já existe no banco, se já existir, retornar 400. Outro exemplo é verificar, ao tentar realizar um delete, se o id do registro que se está tentando deletar, realmente existe. Se não existir, retornar 404.
-
-**Sugestão**: Adicionar paginação no projeto em pontos críticos
->**Justificativa**: Alguns pontos do projeto, conforme o projeto escala, podem retornar uma quantidade muito grande de dados para o frontend, caso não seja adicionado a paginação. Isso pode gerar grandes problemas de performace. Um exemplo de onde poderia ser adicionado a paginação, são nos endpoints de consulta relacionados a pedido. 
 
 **Sugestão**: Proteção contra ataques de força bruta
 >**Justificativa**: Atualmente, não existe nenhum mecanismo de segurança contra ataques de força bruta na autenticação. Desse forma, um algoritmo de força bruta pode ser utilizado para tentar diferentes combinações de senhas para invadir uma conta. 
