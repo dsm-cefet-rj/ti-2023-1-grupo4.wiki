@@ -28,17 +28,17 @@ Link de Acesso à Imagem acima:[Diagrama de Componentes](https://github.com/dsm-
 
 | Módulo | Ação |
 | ------------- | ------------- |
-| Models | |
-| Controllers |
-| utils |   |
-| Middleware| |
-| Configs| |
-| Routes| |
-| Services| |
-| Pages | |
-| Componentes| |
-| Render | |
-| Database | |
+| Models | É onde será definido os schemas no mongoose que irão representar as entidades do projeto |
+| Controllers | É a Camada onde se encontra a lógica principal do _backend_ |
+| Utils | São as Funções úteis que podem ser usadas em diferentes locais do projeto e, por isso, são abstraídas nessa camada.  |
+| Middleware| São os Fluxos que serão executados de forma intermediária (antes de ser chamado a função do controller) |
+| Configs| É a Camada de configurações gerais do projeto|
+| Routes| Definição das rotas da API|
+| Services| Criação de serviços que serão usados pela aplicação |
+| Pages | É a Camada do frontend onde ficará o código de renderização das páginas que serão exibidas ao usuário |
+| Componentes| É a Camada responsável por permitir a reusabilidade de código, definindo os componentes que serão usados em diversos pontos do projeto|
+| Render | É utilizado para descrever o processo de transformação de dados em elementos visuais na interface do usuário|
+| Database | É o Banco de Dados propriamente dito|
 
 ## Padrões de Software Utilizados
 - **Singleton:** A biblioteca ` recoil` é utilizada para armazenar o estado global da aplicação, sempre acessível por todas as páginas e componentes. A qualquer momento, só existe uma instância do gerenciador de estado, compartilhado por toda a aplicação. Esse padrão é utilizado em diversas partes da aplicação, e podem ser observados no diretório `frontend/src/states/`.
