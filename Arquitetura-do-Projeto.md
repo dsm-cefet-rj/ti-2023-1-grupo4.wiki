@@ -87,24 +87,24 @@ Para o projeto criado, as seguintes estratégias serão aplicadas de acordo com 
 - **Escalabilidade**: Para o projeto, o uso da Escalabilidade trará melhorias significativas em questão de desempenho. Para isso, a utilização de serviços em nuvem escaláveis e recursos de balanceamento de cargo são indicados à serem utilizados futuramente.
 
 ## Segurança de Aplicação
-- **Sugestão**: Implementar sistema de refresh token
-- **Justificativa**: O token atual está com a expiração de 48h. Esse tempo de expiração pode ser considerado relativamente alto. Para aumentar a segurança do sistema, pode ser implementado um sistema de refresh token, onde o refresh token terá um tempo de expiração maior, mas para acessar o sistema, será usado o access token que possui uma expiração curta.
+**Sugestão**: Implementar sistema de refresh token
+>**Justificativa**: O token atual está com a expiração de 48h. Esse tempo de expiração pode ser considerado relativamente alto. Para aumentar a segurança do sistema, pode ser implementado um sistema de refresh token, onde o refresh token terá um tempo de expiração maior, mas para acessar o sistema, será usado o access token que possui uma expiração curta.
 
-- **Sugestão**: Usar o _cors_ para limitar entre diferentes origens
-- **Justificativa**: Quando a aplicação estiver no ar, o cors pode ser usado para que seja possível a comunicação apenas entre as origens necessárias.
+**Sugestão**: Usar o _cors_ para limitar entre diferentes origens
+>**Justificativa**: Quando a aplicação estiver no ar, o cors pode ser usado para que seja possível a comunicação apenas entre as origens necessárias.
 
--**Sugestão**: Retirar o .env do repositorio
--**Justificativa**: Uma prática comum de segurança é colocar o caminho do arquivo de variáveis de ambiente, no arquivo _gitignore_. O arquivo _gitignore_ já existe no projeto, mas não está ignorando o .env. Com isso, informações sensíveis ficam expostas, como por exemplo, a conexão com o banco de dados e o secret do token.
+**Sugestão**: Retirar o .env do repositorio
+>**Justificativa**: Uma prática comum de segurança é colocar o caminho do arquivo de variáveis de ambiente, no arquivo _gitignore_. O arquivo _gitignore_ já existe no projeto, mas não está ignorando o .env. Com isso, informações sensíveis ficam expostas, como por exemplo, a conexão com o banco de dados e o secret do token.
 
-- **Sugestão**: Salvar imagens na nuvem
-- **Justificativa**: Atualmente, existe um campo chamado file na _model_ de Item. Não é uma boa prática salvar o buffer no banco de dados. Isso pode diminuir a performance do sistema. O ideal é salvar a imagem na nuvem, seja em um serviço separado para isso ou na própria máquina onde será hospedado o servidor. No banco de dados, será salvo apenas um string que irá ter a referencia dessa imagem.
+**Sugestão**: Salvar imagens na nuvem
+>**Justificativa**: Atualmente, existe um campo chamado file na _model_ de Item. Não é uma boa prática salvar o buffer no banco de dados. Isso pode diminuir a performance do sistema. O ideal é salvar a imagem na nuvem, seja em um serviço separado para isso ou na própria máquina onde será hospedado o servidor. No banco de dados, será salvo apenas um string que irá ter a referencia dessa imagem.
 
-- **Sugestão**: Adicionar mais tratativas de erro no backend
-- **Justificativa**: Muitas endpoint possuem apenas um try catch e retornam um erro, geralmente com status 500, se qualquer erro ocorrer. Deveria ser adicionado mais tratativas, por exemplo, antes de tentar realizar a criação de um registro, verificar se já existe no banco, se já existir, retornar 400. Outro exemplo é verificar, ao tentar realizar um delete, se o id do registro que se está tentando deletar, realmente existe. Se não existir, retornar 404.
+**Sugestão**: Adicionar mais tratativas de erro no backend
+>**Justificativa**: Muitas endpoint possuem apenas um try catch e retornam um erro, geralmente com status 500, se qualquer erro ocorrer. Deveria ser adicionado mais tratativas, por exemplo, antes de tentar realizar a criação de um registro, verificar se já existe no banco, se já existir, retornar 400. Outro exemplo é verificar, ao tentar realizar um delete, se o id do registro que se está tentando deletar, realmente existe. Se não existir, retornar 404.
 
-- **Sugestão**: Adicionar paginação no projeto em pontos críticos
-- **Justificativa**: Alguns pontos do projeto, conforme o projeto escala, podem retornar uma quantidade muito grande de dados para o frontend, caso não seja adicionado a paginação. Isso pode gerar grandes problemas de performace. Um exemplo de onde poderia ser adicionado a paginação, são nos endpoints de consulta relacionados a pedido. 
+**Sugestão**: Adicionar paginação no projeto em pontos críticos
+>**Justificativa**: Alguns pontos do projeto, conforme o projeto escala, podem retornar uma quantidade muito grande de dados para o frontend, caso não seja adicionado a paginação. Isso pode gerar grandes problemas de performace. Um exemplo de onde poderia ser adicionado a paginação, são nos endpoints de consulta relacionados a pedido. 
 
-- **sugestão**: Proteção contra ataques de força bruta
-- **Justificativa**: Atualmente, não existe nenhum mecanismo de segurança contra ataques de força bruta na autenticação. Desse forma, um algoritmo de força bruta pode ser utilizado para tentar diferentes combinações de senhas para invadir uma conta. 
+**Sugestão**: Proteção contra ataques de força bruta
+>**Justificativa**: Atualmente, não existe nenhum mecanismo de segurança contra ataques de força bruta na autenticação. Desse forma, um algoritmo de força bruta pode ser utilizado para tentar diferentes combinações de senhas para invadir uma conta. 
 Pode ser implementado um mecanismo para detectar e bloquear tentativas de acesso não autorizado à aplicação, como bloqueio de IP após várias tentativas falhas de login.
