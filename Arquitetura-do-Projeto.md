@@ -79,7 +79,7 @@ Obs.: No momento, um service já está sendo utilizado na aplicação para as fu
 
 # Sugestões de uso de táticas para melhorar a performance e segurança da aplicação.
 
-Para o projeto criado, as seguintes estratégias serão aplicadas de acordo com objetivo.
+Para o projeto criado, as seguintes estratégias serão aplicadas de acordo com objetivo:
 
 ## Performance
 - **Sugestão**: Utilizar-se do Armazenamento em cache 
