@@ -10,3 +10,6 @@ Para mais informações sobre o projeto, acesse as seguintes páginas:
 * [4. Planejamento de Custos](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/4.-Planejamento-de-Custos)
 * [5. Planejamento de Qualidade](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/5.-Planejamento-de-Qualidade)
 * [6. Status Report #01](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/6.-Status-Report-%2301)
+* [7. Status Report #02](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/7.-Status-Report-%2302)
+* [8. Status Report #03](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/8.-Status-Report%2303)
+* [9. Status Report #04](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/9.-Status-Report%2304)
