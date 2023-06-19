@@ -13,3 +13,4 @@ Para mais informações sobre o projeto, acesse as seguintes páginas:
 * [7. Status Report #02](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/7.-Status-Report-%2302)
 * [8. Status Report #03](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/8.-Status-Report%2303)
 * [9. Status Report #04](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/9.-Status-Report%2304)
+* [10. Encerramento](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/wiki/10.-Termo-de-Encerramento-do-Projeto)
