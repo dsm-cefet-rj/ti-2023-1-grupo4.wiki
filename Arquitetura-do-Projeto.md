@@ -23,10 +23,10 @@ Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidade
 ## Diagrama de Componentes
 
 
-![DiagramComponentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/339a3314-07e4-4ba8-9702-28f4bd48b568)
+![NovoDiagram](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/ae4b38ca-ddb8-4339-8ff3-59aa8770a3ce)
 
 
-Link de Acesso à Imagem acima:[Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/339a3314-07e4-4ba8-9702-28f4bd48b568)
+Link de Acesso à Imagem acima:[Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/ae4b38ca-ddb8-4339-8ff3-59aa8770a3ce)
 
 No diagrama acima, componentes que tinham a mesma função foram substituídos por apenas um, com final Geral.
 
@@ -56,9 +56,8 @@ No diagrama acima, componentes que tinham a mesma função foram substituídos p
 # Arquitetura To - Be
 
 ## Diagrama de Componentes Modificado
-![MelhoradoDIAGRAM](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/295d8161-4eb9-4eab-aa1a-770a708c539e)
-
-Link de Acesso à imagem acima: [Modificação do Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/295d8161-4eb9-4eab-aa1a-770a708c539e)
+![MelhoriaDIAG](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/a4908406-588f-4e2a-be7e-cbac4d7ccf1b)
+Link de Acesso à imagem acima: [Modificação do Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/a4908406-588f-4e2a-be7e-cbac4d7ccf1b)
 
 
 Foram sugeridas as seguintes modificações a fim de atender uma arquitetura ideal para o projeto.
