@@ -64,12 +64,12 @@ Foram sugeridas as seguintes modificações a fim de atender uma arquitetura ide
 | Modificação | Justificativa |
 | ------------- | ------------- |
 | Remoção do Cabeçalho Admin de `_frontend/src/componentes_`| Criação de Apenas um cabeçalho que engloba tudo. Essa modificação serve para diminuir a quantidade de arquivos e trazer um padrão simples ao projeto.|
-| Criação de um service para cada controller em `_backend/src/services_` | Serve para criar uma camada de abstração suficiente evitando a manipulação direta do banco de dados e o service poderá cuidar de validações evitando conflitos e centralizando acesso aos dados. Foi chamado de Geral no Diagrama.|
+| Criação de um service para cada controller em `_backend/src/services_` | Serve para criar uma camada de abstração suficiente evitando a manipulação direta do banco de dados e o service poderá cuidar de validações evitando conflitos e centralizando acesso aos dados. Esse componente foi chamado de ServicesGeral no Diagrama.|
 
 
 ## Padrões de Software Sugeridos:
 
-- **State:** A lógica de status do pedido poderia utilizar melhor esse padrão para gerenciar a mudança da situação de um pedido. Assim, seria possível encapsular uma lógica diferente para cada estado possível, com funções de transição de um estado para outro (como gerar uma notificação para o usuário, ou permitir a operação “Confirmar entrega”, que só estaria disponível quando o status fosse “Saiu para entrega”), o que faciltaria a manutenção da lógica da aplicação.
+- **State:** A lógica de status do pedido poderia utilizar melhor esse padrão para gerenciar a mudança da situação de um pedido. Assim, seria possível encapsular uma lógica diferente para cada estado possível, com funções de transição de um estado para outro (como gerar uma notificação para o usuário, ou permitir a operação “Confirmar entrega”, que só estaria disponível quando o status fosse “Saiu para entrega”), o que facilitaria a manutenção da lógica da aplicação.
 
 - **Command:** A fila de pedidos a ser apresentada na cozinha pode ser implementada utilizando o padrão _Command_. Cada solicitação de pedido gera um comando para que o pedido entre numa fila, onde o primeiro pedido a ser feito é o primeiro a ser atendido. Do lado da cozinha, deve haver também um comando que libere o pedido para entrega uma vez que estiver pronto, gerando uma atualização no status do pedido.
 
@@ -80,7 +80,7 @@ Foram sugeridas as seguintes modificações a fim de atender uma arquitetura ide
 - **Adapter:** Esse padrão pode ser utilizado para simplificar a interação com os objetos a partir da criação de serviços de manipulação para cada tipo de dado, evitando a interação direta com o banco de dados. Assim, cada _service_ criado pode cuidar de etapas como consulta, atualização, validação e persistência, implementando para isso qualquer lógica – simples ou complexa. Assim, todas as partes da aplicação que precisassem manipular um recurso específico o fariam através da mesma interface.
 Obs.: No momento, um service já está sendo utilizado na aplicação para as funcionalidades de login e carrinho. Porém, outros também poderiam ser criado para a manipulação dos demais componentes (produto, pedido etc.)
 
-- **DAO:** Apesar de estar sendo usado no backend, também seria possível usufruir desse padrão no frontend, trazendo mais facilidade ao acesso de dados a cada objeto. Não existe, no momento, uma representação das estruturas `Delivery`, `Item`, `Order` e `User` no front-end — logo, caso alguma alteração seja feita no backend e novos campos sejam incluídos ou modificados, será dificíl atualizar o front-end para refletir essas mudanças.
+- **DAO:** Apesar de estar sendo usado no backend, também seria possível usufruir desse padrão no frontend, trazendo mais facilidade ao acesso de dados a cada objeto. Não existe, no momento, uma representação das estruturas `Delivery`, `Item`, `Order` e `User` no front-end — logo, caso alguma alteração seja feita no backend e novos campos sejam incluídos ou modificados, será difícil atualizar o front-end para refletir essas mudanças.
 
 # Sugestões de uso de táticas para melhorar a performance e segurança da aplicação.
 
