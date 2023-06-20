@@ -29,8 +29,7 @@ Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidade
 Link de Acesso à Imagem acima:[Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/ae4b38ca-ddb8-4339-8ff3-59aa8770a3ce)
 
 No diagrama acima, componentes que tinham a mesma função foram substituídos por apenas um, com final Geral.
-
-
+Abaixo, explicação geral dos módulos e suas respectivas ações.
 
 | Módulo | Ação |
 | ------------- | ------------- |
