@@ -22,11 +22,13 @@ Além disso, é possível observar uma sub-arquitetura seguindo o padrão MVC (M
 Essa estrutura no padrão MVC ajuda a promover a separação de responsabilidades, facilitando a manutenção e a evolução do projeto ao longo do tempo. Foi feito um Diagrama de Componentes a fim de observar claramente a estrutura MVC.
 ## Diagrama de Componentes
 
-![projetoPACKAGE](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/64960dc4-a068-4173-93cc-02b79d77e65b)
 
-Link de Acesso à Imagem acima:[Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/64960dc4-a068-4173-93cc-02b79d77e65b)
+![DiagramComponentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/339a3314-07e4-4ba8-9702-28f4bd48b568)
 
-O diagrama acima foi feito de forma completa, sem remoção nenhuma de componentes. Também foi realizado um Diagrama de Componentes reduzido, com a remoção de elementos visuais para fins estéticos. Ele está abaixo:
+
+Link de Acesso à Imagem acima:[Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/339a3314-07e4-4ba8-9702-28f4bd48b568)
+
+No diagrama acima, componentes que tinham a mesma função foram substituídos por apenas um, com final Geral.
 
 
 
@@ -63,7 +65,7 @@ Foram sugeridas as seguintes modificações a fim de atender uma arquitetura ide
 | Modificação | Justificativa |
 | ------------- | ------------- |
 | Remoção do Cabeçalho Admin de `_frontend/src/componentes_`| Criação de Apenas um cabeçalho que engloba tudo. Essa modificação serve para diminuir a quantidade de arquivos e trazer um padrão simples ao projeto.|
-| Criação de um service para cada controller em `_backend/src/services_` | Serve para criar uma camada de abstração suficiente evitando a manipulação direta do banco de dados e o service poderá cuidar de validações evitando conflitos e centralizando acesso aos dados.|
+| Criação de um service para cada controller em `_backend/src/services_` | Serve para criar uma camada de abstração suficiente evitando a manipulação direta do banco de dados e o service poderá cuidar de validações evitando conflitos e centralizando acesso aos dados. Foi chamado de Geral no Diagrama.|
 
 
 ## Padrões de Software Sugeridos:
@@ -90,7 +92,7 @@ Para o projeto criado, as seguintes estratégias serão aplicadas de acordo com 
 > **Justificativa**É aconselhável, para o projeto, utilizar o armazenamento em cache, principalmente nos dados que são acessados frequentemente, como o Cardápio e o Carrinho. Isso reduz a carga no banco de dados e aumenta a velocidade de resposta de aplicação.
 
 - **Sugestão**: Uso melhor do Design Responsivo: 
-> **Justificativa**: Indica-se, para o Aplicativo, o uso de um design responsivo e adaptável à diversos dispositivos, como computador, celular e Tablets. Isso fará com que a experiência do cliente seja constante no dispositivo desejado pelo cliente. Além disso, o design responsivo auxilia no gerenciamento da aplicação pelos autores e também pelos usuários. 
+> **Justificativa**: Indica-se, para o Aplicativo, o uso de um design responsivo e adaptável à diversos dispositivos, como computador, celular e _Tablets_. Isso fará com que a experiência do cliente seja constante no dispositivo desejado pelo cliente. Além disso, o design responsivo auxilia no gerenciamento da aplicação pelos autores e também pelos usuários. 
 
 - **Sugestão**: Escalabilidade
 > **Justificativa** Para o projeto, o uso da Escalabilidade trará melhorias significativas em questão de desempenho. Para isso, a utilização de serviços em nuvem escaláveis e recursos de balanceamento de cargo são indicados à serem utilizados futuramente. É indicado também organizar o código em módulos, pois facilita a manutenção conforme o projeto vai avançando.
