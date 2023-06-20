@@ -56,8 +56,10 @@ No diagrama acima, componentes que tinham a mesma função foram substituídos p
 # Arquitetura To - Be
 
 ## Diagrama de Componentes Modificado
-![MelhoriasPKG](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/93d97d50-9e86-4055-883e-729c81ad7a06)
-Link de Acesso à imagem acima: [Modificação do Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/93d97d50-9e86-4055-883e-729c81ad7a06)
+![MelhoradoDIAGRAM](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/295d8161-4eb9-4eab-aa1a-770a708c539e)
+
+Link de Acesso à imagem acima: [Modificação do Diagrama de Componentes](https://github.com/dsm-cefet-rj/ti-2023-1-grupo4/assets/34262698/295d8161-4eb9-4eab-aa1a-770a708c539e)
+
 
 
 Foram sugeridas as seguintes modificações a fim de atender uma arquitetura ideal para o projeto.
